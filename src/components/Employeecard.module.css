@@ -1,0 +1,18 @@
+.employeecard{
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    width: 60%;
+    max-width: 240px;
+    border: 3px solid black;
+    border-radius: 20px;
+    padding: 10px;
+    margin: 10px;
+    
+}
+.employeecard:hover{
+    box-shadow: 5px 5px 15px 5px rgba(0,0,0,0.6);
+    transform: scale(1.05);
+    transition: all 0.4s ease-in-out;
+    background-color: #000000;
+}   
